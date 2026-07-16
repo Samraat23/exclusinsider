@@ -1,0 +1,70 @@
+{
+  "hero": {
+    "eyebrow": "Access Granted",
+    "headline": "The Agency Your Competitors Hope You Never Find",
+    "subcopy": "ExclusInsider operates on referral, reputation, and results. We build, market, and defend the digital presence of brands that have outgrown the open market of agencies.",
+    "primaryCta": { "label": "Request Access", "href": "/contact" },
+    "secondaryCta": { "label": "View The Services File", "href": "/services" },
+    "credentials": ["Referral-Only Intake", "10-Year Track Record", "9,412 Clearances Issued"]
+  },
+  "trustedLogos": {
+    "eyebrow": "Cleared For",
+    "heading": "Brands Operating Under Our Advisory",
+    "logos": ["MERIDIAN & CO", "NORTHGATE CAPITAL", "VELOUR HOUSE", "ARKON LABS", "THE STANDING ROOM", "GILT FOUNDRY", "PALISADE GROUP", "AUGUR & WREN"]
+  },
+  "stats": {
+    "eyebrow": "The Ledger",
+    "heading": "Numbers We Don't Round Up",
+    "items": [
+      { "value": 214, "suffix": "M+", "label": "Client Revenue Influenced" },
+      { "value": 9412, "suffix": "", "label": "Clearances Issued Since 2015" },
+      { "value": 96, "suffix": "%", "label": "Client Retention Rate" },
+      { "value": 41, "suffix": "", "label": "Industries On File" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Case File 001",
+    "heading": "Not An Agency. A Standing Advantage.",
+    "body": "ExclusInsider was built on a simple observation: the brands winning quietly aren't hiring the loudest agencies — they're working with the ones nobody talks about publicly. We keep client rosters private, results documented, and access limited on purpose. What you get in return is a team that treats your growth like classified material worth protecting.",
+    "points": ["Referral-only client intake", "Senior strategists on every account", "No junior hand-offs, ever", "Reporting built for boardrooms, not vanity"],
+    "cta": { "label": "Read The Full Dossier", "href": "/about" }
+  },
+  "whyChooseUs": {
+    "eyebrow": "The Difference",
+    "heading": "Why Brands Stay Once They're In",
+    "items": [
+      { "title": "Senior Talent Only", "description": "Every account is run by strategists with a decade in-category, not account managers reading from a playbook." },
+      { "title": "Radical Transparency In Reporting", "description": "You see the same dashboards we do — no filtered summaries, no cherry-picked wins." },
+      { "title": "Retainers With An Exit Clause", "description": "No multi-year lock-ins. We keep clients because the work holds up, not because the contract does." },
+      { "title": "One Point Of Contact", "description": "A single senior lead across every discipline, so nothing gets lost between departments." }
+    ]
+  },
+  "teamPreview": {
+    "eyebrow": "The Roster",
+    "heading": "The Operators Behind The Work"
+  },
+  "testimonials": {
+    "eyebrow": "On Record",
+    "heading": "What Members Say — When They're Willing To"
+  },
+  "faq": {
+    "eyebrow": "Intake Questions",
+    "heading": "Before You Request Access"
+  },
+  "latestBlogs": {
+    "eyebrow": "The Briefing",
+    "heading": "Field Notes From Inside The Work"
+  },
+  "newsletter": {
+    "eyebrow": "Off The Record",
+    "heading": "Intelligence We Don't Publish Anywhere Else",
+    "body": "A monthly briefing on what's actually moving rankings, revenue, and attention — sent only to those on the list.",
+    "ctaLabel": "Join The List"
+  },
+  "contactCta": {
+    "eyebrow": "Final Clearance",
+    "heading": "Ready To Be Let In?",
+    "body": "Access isn't granted to everyone who asks. Tell us about your brand, and we'll tell you honestly whether we're the right fit.",
+    "ctaLabel": "Request Access"
+  }
+}

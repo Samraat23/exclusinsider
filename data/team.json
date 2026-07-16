@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "vivienne-marchetti",
+    "name": "Vivienne Marchetti",
+    "role": "Founder & Managing Director",
+    "initials": "VM",
+    "bio": "Vivienne spent eight years running growth at two venture-backed consumer brands before founding ExclusInsider on a bet: that the best clients want a partner, not a vendor. She sets strategy on every account personally in the first ninety days.",
+    "focus": ["Brand Strategy", "Client Advisory", "Growth Architecture"],
+    "quote": "We don't take clients. We admit members."
+  },
+  {
+    "slug": "desmond-okafor",
+    "name": "Desmond Okafor",
+    "role": "Head of Engineering",
+    "initials": "DO",
+    "bio": "Desmond leads every web and application build, having previously shipped products at scale for fintech and logistics platforms. He reviews every line that reaches production, on principle.",
+    "focus": ["Web Development", "Application Architecture", "Technical SEO"],
+    "quote": "If it isn't fast, it isn't finished."
+  },
+  {
+    "slug": "isla-thorne",
+    "name": "Isla Thorne",
+    "role": "Director of Search & Content",
+    "initials": "IT",
+    "bio": "Isla built her reputation rescuing sites from algorithm penalties before most agencies knew what caused them. She now runs SEO and content strategy for the firm's full client roster.",
+    "focus": ["SEO Strategy", "Content Strategy", "Digital PR"],
+    "quote": "Rankings are just reputation, measured."
+  },
+  {
+    "slug": "mateo-reyes",
+    "name": "Mateo Reyes",
+    "role": "Creative Director",
+    "initials": "MR",
+    "bio": "Mateo trained in editorial design before moving into digital, and it shows — every interface he directs reads like it was composed, not assembled. He leads the design system across all client work.",
+    "focus": ["UI/UX Design", "Brand Identity", "Art Direction"],
+    "quote": "Design is the only argument nobody can interrupt."
+  },
+  {
+    "slug": "priya-ananthan",
+    "name": "Priya Ananthan",
+    "role": "Head of Paid & Lifecycle Marketing",
+    "initials": "PA",
+    "bio": "Priya spent six years managing eight-figure ad budgets in-house before joining ExclusInsider to build the paid social and email lifecycle practice from the ground up.",
+    "focus": ["Paid Social", "Email Marketing", "Lifecycle Strategy"],
+    "quote": "Attention is rented. Loyalty is earned in the inbox."
+  },
+  {
+    "slug": "julian-ashworth",
+    "name": "Julian Ashworth",
+    "role": "Director of Client Relations",
+    "initials": "JA",
+    "bio": "Julian is the single point of contact for the firm's most senior accounts, translating strategy across departments so nothing gets lost between the work and the client who commissioned it.",
+    "focus": ["Account Strategy", "Client Advisory", "Reporting"],
+    "quote": "Every client should feel like our only client."
+  }
+]

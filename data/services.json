@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "website-design-development",
+    "title": "Website Design & Development",
+    "shortDescription": "Digital headquarters built like a vault — beautiful on approach, engineered underneath.",
+    "icon": "globe",
+    "dossierNumber": "001",
+    "heroHeadline": "A Website That Reads Like A Standing Invitation",
+    "heroSubcopy": "Most sites beg for attention. Yours will screen for it. We design and build web experiences that feel less like a brochure and more like a members' entrance — curated, deliberate, and quietly expensive.",
+    "benefits": [
+      { "title": "Built For Conversion, Not Compliments", "description": "Every layout decision is tested against one question: does it move a visitor toward a decision, or just look nice while they leave." },
+      { "title": "Loads Before They Change Their Mind", "description": "Sub-second interactions on modern infrastructure. We treat page speed as a trust signal, not a technical afterthought." },
+      { "title": "Owned, Not Rented", "description": "You get the codebase, the CMS, and the keys. No agency lock-in, no mystery platform fees three years in." },
+      { "title": "Engineered For Search From Day One", "description": "Semantic markup, clean information architecture, and technical SEO baked into the build — not bolted on after launch." }
+    ],
+    "features": [
+      "Custom UI design in Figma, no theme-store templates",
+      "Next.js / React front-end for speed and stability",
+      "Headless CMS so your team edits without touching code",
+      "Fully responsive across mobile, tablet, and desktop",
+      "Accessibility pass to WCAG 2.1 AA",
+      "Analytics and conversion tracking wired in at launch"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "We audit your category, your three closest competitors, and the twelve seconds a visitor actually gives you." },
+      { "step": "Blueprint", "description": "Sitemap, content architecture, and wireframes — the structural case file before a single pixel is styled." },
+      { "step": "Design", "description": "High-fidelity design in your brand's register, reviewed with you in two focused rounds, not endless ones." },
+      { "step": "Build", "description": "Front-end and CMS development in parallel sprints, with a staging link you can watch grow." },
+      { "step": "Clearance", "description": "QA across devices, performance tuning, and a final security sweep before the doors open." },
+      { "step": "Launch & Watch", "description": "We go live, monitor the first 30 days closely, and hand you a dashboard, not a goodbye email." }
+    ],
+    "technologies": ["Next.js", "React", "Tailwind CSS", "Headless CMS", "Vercel / Cloud Hosting", "Google Analytics 4"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Foundation",
+      "headline": "Sites Start At A Fixed Scope, Not A Blank Check",
+      "body": "We quote a defined scope before a single hour is billed. No retainers disguised as \"discovery,\" no invoices that mysteriously grow.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "How long does a typical build take?", "answer": "Most sites clear the vault in 6 to 10 weeks from signed brief to launch, depending on page count and integrations." },
+      { "question": "Do you work with our existing brand guidelines?", "answer": "Yes, and we'll flag anywhere they're quietly working against you — with data, not opinion." },
+      { "question": "Will I be able to update the site myself?", "answer": "Every build ships with an editor-friendly CMS and a short handover session recorded for your team's archive." },
+      { "question": "What happens after launch?", "answer": "You can walk away with the keys, or stay on retainer for ongoing optimization. Both doors stay open." }
+    ],
+    "relatedSlugs": ["ui-ux-design", "custom-web-application-development", "wordpress-website-development"]
+  },
+  {
+    "slug": "mobile-app-development",
+    "title": "Mobile App Development",
+    "shortDescription": "Native-grade apps built for brands that live on the home screen, not in a folder.",
+    "icon": "device",
+    "dossierNumber": "002",
+    "heroHeadline": "Earn The Home Screen. Keep It.",
+    "heroSubcopy": "An app is the one property your customer opens on purpose, every day. We design and engineer mobile products worth that real estate — fast, native-feeling, and built to survive an update cycle.",
+    "benefits": [
+      { "title": "Cross-Platform Efficiency", "description": "One codebase, native performance on iOS and Android — your budget builds one product, not two." },
+      { "title": "Retention-First UX", "description": "Onboarding, push strategy, and navigation designed around the behaviors that keep users coming back." },
+      { "title": "App Store Readiness Included", "description": "We handle store listings, screenshots, and submission requirements so approval isn't a surprise obstacle." },
+      { "title": "Built To Scale With You", "description": "Clean architecture and API design that doesn't need a rebuild the moment you hit real traffic." }
+    ],
+    "features": [
+      "iOS and Android from a single React Native codebase",
+      "Custom UI matched to your brand system, not platform defaults",
+      "Secure API integration and third-party service connections",
+      "Push notification and in-app messaging infrastructure",
+      "Offline-first data handling where relevant",
+      "Post-launch crash monitoring and analytics"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "We map user goals, device behavior, and the two or three features that actually justify the download." },
+      { "step": "Blueprint", "description": "User flows, information architecture, and a clickable prototype before development begins." },
+      { "step": "Design", "description": "Native-feeling interface design, motion included, tested against real device sizes." },
+      { "step": "Build", "description": "Sprint-based development with builds pushed to TestFlight and internal Android tracks weekly." },
+      { "step": "Clearance", "description": "Device testing, performance profiling, and store-compliance review." },
+      { "step": "Launch & Watch", "description": "Store submission, launch monitoring, and a 30-day stability window before we step back." }
+    ],
+    "technologies": ["React Native", "Node.js APIs", "Firebase / Cloud Backends", "App Store Connect", "Google Play Console", "Push Notification Services"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Deployment",
+      "headline": "Fixed-Scope App Builds, Milestone Billing",
+      "body": "You approve each milestone before it's billed. No black-box development, no invoices for work you haven't seen.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "Do you build native Swift or Kotlin apps?", "answer": "For most clients React Native delivers native-grade performance at a fraction of the cost — we'll recommend fully native only when your product genuinely requires it." },
+      { "question": "How long does app development take?", "answer": "A focused MVP typically clears in 10 to 14 weeks; complex products run longer and are scoped in phases." },
+      { "question": "Do you handle App Store and Play Store submission?", "answer": "Yes, listing assets, compliance review, and submission are part of every engagement." },
+      { "question": "What about ongoing maintenance?", "answer": "OS updates break things whether you're watching or not. We offer retainer coverage so you're never the last to know." }
+    ],
+    "relatedSlugs": ["custom-web-application-development", "ui-ux-design", "website-design-development"]
+  },
+  {
+    "slug": "search-engine-optimization",
+    "title": "Search Engine Optimization",
+    "shortDescription": "We don't chase the algorithm. We read its file before it's public.",
+    "icon": "search",
+    "dossierNumber": "003",
+    "heroHeadline": "Rank Like You Already Know What's Coming",
+    "heroSubcopy": "SEO isn't a checklist you buy once. It's an ongoing intelligence operation — technical, editorial, and competitive. We run it like one, with reporting that tells you what actually moved and why.",
+    "benefits": [
+      { "title": "Technical Foundation First", "description": "Crawlability, site speed, and structured data fixed before content strategy — the parts competitors skip." },
+      { "title": "Content Built To Rank And Convert", "description": "Search-intent research paired with your brand voice, not generic keyword stuffing." },
+      { "title": "White-Hat, Always", "description": "No link schemes, no shortcuts that cost you an algorithm update later. Growth that survives audits." },
+      { "title": "Reporting You Can Actually Read", "description": "Monthly briefings on rankings, traffic quality, and revenue impact — not a wall of vanity metrics." }
+    ],
+    "features": [
+      "Full technical SEO audit and remediation",
+      "Keyword and search-intent mapping by funnel stage",
+      "On-page optimization across priority pages",
+      "Editorial content calendar and briefs",
+      "Authoritative link acquisition and digital PR",
+      "Local SEO and Google Business Profile management"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Full technical and competitive audit — where you rank, where you should, and what's blocking the gap." },
+      { "step": "Blueprint", "description": "A prioritized roadmap ordered by impact, not effort. Quick wins first, structural fixes second." },
+      { "step": "Build", "description": "Technical fixes, on-page optimization, and content production run in parallel, not sequence." },
+      { "step": "Amplify", "description": "Digital PR and authoritative link building to signal relevance beyond your own site." },
+      { "step": "Clearance", "description": "Monthly review of rankings, indexation, and Core Web Vitals against the roadmap." },
+      { "step": "Launch & Watch", "description": "Ongoing iteration as search behavior and algorithms shift — SEO never gets a launch date." }
+    ],
+    "technologies": ["Google Search Console", "Google Analytics 4", "Screaming Frog", "Ahrefs / Semrush", "Schema.org Markup", "Core Web Vitals Tooling"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Standing Retainer",
+      "headline": "SEO Is A Retainer, Not A One-Time Favor",
+      "body": "We structure engagements in 6 and 12-month arcs because that's how long real ranking gains take to compound — and we'll say so upfront.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "How soon will we see results?", "answer": "Technical fixes can move quickly; meaningful ranking and traffic gains typically build over 4 to 6 months and compound from there." },
+      { "question": "Do you guarantee page-one rankings?", "answer": "Anyone who guarantees a specific rank is guessing or gaming a system that will eventually penalize you. We guarantee the work, the reporting, and the trajectory." },
+      { "question": "Do you write the content yourselves?", "answer": "Yes — briefed, researched, and written in-house or in close collaboration with your subject matter experts." },
+      { "question": "Is local SEO included?", "answer": "For location-based businesses, yes. Google Business Profile and local citation management are part of the standard engagement." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "social-media-marketing", "website-design-development"]
+  },
+  {
+    "slug": "email-marketing-services",
+    "title": "Email Marketing Services",
+    "shortDescription": "The one channel you own outright. We make sure it's worth owning.",
+    "icon": "mail",
+    "dossierNumber": "004",
+    "heroHeadline": "The Inbox Is Still The Most Exclusive Room In Marketing",
+    "heroSubcopy": "No algorithm decides who sees your email. We build lifecycle programs, segmentation, and copy that make people glad you're in their inbox — and glad they let you in.",
+    "benefits": [
+      { "title": "Segmentation That Respects Intelligence", "description": "Behavioral and lifecycle segmentation so every send feels personally addressed, not blasted." },
+      { "title": "Automation That Works While You Sleep", "description": "Welcome series, abandoned cart, re-engagement, and post-purchase flows built once, compounding forever." },
+      { "title": "Deliverability Taken Seriously", "description": "List hygiene, authentication, and sending reputation managed so your emails land in the inbox, not the void." },
+      { "title": "Revenue Attribution, Not Just Opens", "description": "We report on the metric that matters — dollars generated per send, per flow, per segment." }
+    ],
+    "features": [
+      "Full lifecycle automation build-out",
+      "List segmentation and behavioral targeting",
+      "Custom email template design matched to brand",
+      "A/B testing on subject lines, send times, and content",
+      "Deliverability audit and sender reputation management",
+      "Monthly performance and revenue reporting"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Audit of your current list health, sender reputation, and existing flow performance." },
+      { "step": "Blueprint", "description": "Segmentation strategy and a flow map covering welcome, nurture, retention, and win-back." },
+      { "step": "Design", "description": "On-brand templates built for readability across every inbox client, not just the pretty ones." },
+      { "step": "Build", "description": "Automation logic configured and tested against edge cases before a single live send." },
+      { "step": "Clearance", "description": "Deliverability checks and a controlled send to confirm inbox placement before full rollout." },
+      { "step": "Launch & Watch", "description": "Ongoing A/B testing and optimization against open, click, and revenue benchmarks." }
+    ],
+    "technologies": ["Klaviyo / Mailchimp", "HTML Email Development", "SPF / DKIM / DMARC", "Segmentation Engines", "A/B Testing Tools", "Revenue Attribution Dashboards"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Lifecycle Program",
+      "headline": "Flat Monthly Retainer, Full Flow Ownership",
+      "body": "One retainer covers strategy, design, copy, and reporting — your flows stay live and improving without a new invoice for every tweak.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "What email platforms do you work with?", "answer": "Primarily Klaviyo for commerce brands and Mailchimp or HubSpot for service businesses — we'll recommend based on your stack." },
+      { "question": "Can you work with our existing list?", "answer": "Yes, though we'll run a hygiene pass first. A smaller, engaged list outperforms a large, ignored one every time." },
+      { "question": "How is success measured?", "answer": "Revenue per email, flow-level conversion rate, and list growth — opens and clicks are a means, not the goal." },
+      { "question": "Do you write the copy too?", "answer": "Yes, copywriting is included and matched to the same voice used across your site and social presence." }
+    ],
+    "relatedSlugs": ["social-media-marketing", "search-engine-optimization", "custom-web-application-development"]
+  },
+  {
+    "slug": "social-media-marketing",
+    "title": "Social Media Marketing",
+    "shortDescription": "Presence built like reputation — earned in public, protected in private.",
+    "icon": "share",
+    "dossierNumber": "005",
+    "heroHeadline": "Say Less. Mean More. Get Watched.",
+    "heroSubcopy": "Volume isn't strategy. We build social presences with a point of view — content calendars, paid amplification, and community management that make your brand feel like the room everyone's trying to get into.",
+    "benefits": [
+      { "title": "Platform-Specific Strategy", "description": "What works on LinkedIn dies on TikTok. We build native strategy per platform, not one post reformatted five ways." },
+      { "title": "Content With A Point Of View", "description": "Editorial direction rooted in your brand's actual voice — confident, specific, never generic filler." },
+      { "title": "Paid Social That Pays For Itself", "description": "Audience-tested creative and precise targeting, reported against cost-per-result, not just impressions." },
+      { "title": "Community Management, Not Just Posting", "description": "Comments, DMs, and reputation moments handled in your tone, in real time." }
+    ],
+    "features": [
+      "Platform-specific content strategy and calendars",
+      "Original creative — graphics, short-form video, copy",
+      "Paid social campaign management and optimization",
+      "Community management and response protocols",
+      "Influencer and creator partnership sourcing",
+      "Monthly analytics and competitive benchmarking"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Audit of current channels, competitor presence, and where your audience actually spends attention." },
+      { "step": "Blueprint", "description": "Platform selection, content pillars, and a publishing cadence built around capacity, not vanity." },
+      { "step": "Design", "description": "Templated and custom creative systems so content stays consistent without feeling repetitive." },
+      { "step": "Build", "description": "Content production and scheduling, with paid campaigns layered on proven organic performers." },
+      { "step": "Clearance", "description": "Weekly performance checks and creative iteration based on what the data actually shows." },
+      { "step": "Launch & Watch", "description": "Ongoing community management and monthly strategy recalibration." }
+    ],
+    "technologies": ["Meta Ads Manager", "TikTok Ads Manager", "LinkedIn Campaign Manager", "Scheduling & Analytics Suites", "Creative Editing Tools", "Social Listening Platforms"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Presence Retainer",
+      "headline": "Content, Community, And Paid — One Retainer",
+      "body": "Strategy, creative, scheduling, and paid management under a single monthly fee. No separate invoice per platform.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "Which platforms do you recommend?", "answer": "Whichever ones your actual customers use — we'd rather dominate two platforms than dabble in five." },
+      { "question": "Do you handle paid ads too?", "answer": "Yes, paid social campaign strategy and management are included, budget managed separately from retainer." },
+      { "question": "Who creates the content?", "answer": "Our in-house creative team, briefed on your brand voice and reviewed by you before anything publishes." },
+      { "question": "How do you measure success?", "answer": "Engagement quality, audience growth, and — where applicable — attributed pipeline or revenue, not just follower counts." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "search-engine-optimization", "ui-ux-design"]
+  },
+  {
+    "slug": "custom-web-application-development",
+    "title": "Custom Web Application Development",
+    "shortDescription": "Bespoke software for operations too specific for off-the-shelf tools.",
+    "icon": "code",
+    "dossierNumber": "006",
+    "heroHeadline": "When The Off-The-Shelf Tool Runs Out Of Road",
+    "heroSubcopy": "Some workflows are too particular to your business for a SaaS subscription to solve. We design and build custom web applications — internal tools, client portals, and platforms engineered around how you actually operate.",
+    "benefits": [
+      { "title": "Built Around Your Workflow", "description": "Not a generic template forced onto your process — software modeled on the way your team actually works." },
+      { "title": "Scalable Architecture", "description": "Engineered to handle growth in users, data, and complexity without a costly rebuild down the line." },
+      { "title": "Secure By Design", "description": "Authentication, role-based access, and data handling built to enterprise-grade security standards." },
+      { "title": "Integrates With Your Existing Stack", "description": "Clean API connections to the CRMs, ERPs, and tools you already depend on." }
+    ],
+    "features": [
+      "Custom-built front-end and back-end architecture",
+      "Role-based user permissions and authentication",
+      "Database design and API development",
+      "Third-party and internal system integrations",
+      "Admin dashboards and reporting tools",
+      "Cloud hosting, deployment, and scaling strategy"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Deep-dive into current workflow, pain points, and the exact problem the application needs to solve." },
+      { "step": "Blueprint", "description": "System architecture, data modeling, and user flow mapping before a line of code is written." },
+      { "step": "Design", "description": "Interface design for the humans who'll use this daily — clarity over cleverness." },
+      { "step": "Build", "description": "Agile sprints with staging environments so you watch the system take shape in real time." },
+      { "step": "Clearance", "description": "QA, load testing, and security review before anything touches production data." },
+      { "step": "Launch & Watch", "description": "Phased rollout, team training, and a support window to catch what only real use reveals." }
+    ],
+    "technologies": ["React", "Node.js", "PostgreSQL / MongoDB", "REST & GraphQL APIs", "AWS / Cloud Infrastructure", "Docker"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Engineering Partnership",
+      "headline": "Scoped In Phases, Billed On Delivery",
+      "body": "Complex builds are broken into phases with clear deliverables — you fund the next phase once the last one proves out.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "How is this different from a website?", "answer": "A website informs. A web application does work — manages data, automates process, and often requires logins and permissions." },
+      { "question": "Can you integrate with our existing tools?", "answer": "Yes, API integration with CRMs, ERPs, and internal systems is core to most custom builds." },
+      { "question": "How long does a custom build take?", "answer": "Ranges widely — a focused internal tool might take 8 weeks; a full platform can run 4 to 6 months across phases." },
+      { "question": "Who owns the code?", "answer": "You do, in full, from day one. We build it, but it's never held hostage." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "ui-ux-design"]
+  },
+  {
+    "slug": "wordpress-website-development",
+    "title": "WordPress Website Development",
+    "shortDescription": "The world's most-used CMS, built the way it should be — clean, fast, secure.",
+    "icon": "wordpress",
+    "dossierNumber": "007",
+    "heroHeadline": "WordPress Without The Bloat You've Come To Expect",
+    "heroSubcopy": "WordPress earned its reputation the hard way — through a decade of clunky page builders and plugin sprawl. We build it differently: custom themes, minimal plugins, and performance that doesn't apologize for the platform.",
+    "benefits": [
+      { "title": "Custom Theme, Not A Marketplace Template", "description": "Hand-coded to your design, not assembled from a $59 theme with half its features disabled." },
+      { "title": "Editor-Friendly By Design", "description": "Your team edits content confidently without breaking layouts or needing a developer on call." },
+      { "title": "Performance-Tuned", "description": "Minimal plugin footprint, optimized queries, and caching configured for genuinely fast load times." },
+      { "title": "Hardened Against The Usual Threats", "description": "Security hardening, regular updates, and backup protocols — WordPress's real risks, actually managed." }
+    ],
+    "features": [
+      "Custom theme design and development",
+      "Gutenberg block-based editing for your team",
+      "WooCommerce integration for ecommerce builds",
+      "Performance optimization and caching setup",
+      "Security hardening and malware protection",
+      "SEO-ready structure from initial build"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Audit of content needs, editorial workflow, and — for migrations — what's currently underperforming." },
+      { "step": "Blueprint", "description": "Sitemap and custom block architecture planned around how your team will actually use the editor." },
+      { "step": "Design", "description": "Full custom design in your brand system, not a modified off-the-shelf theme." },
+      { "step": "Build", "description": "Theme and custom block development, plugin selection kept deliberately minimal." },
+      { "step": "Clearance", "description": "Performance testing, security hardening, and cross-browser QA." },
+      { "step": "Launch & Watch", "description": "Migration or launch, editor training, and a maintenance plan to keep it that way." }
+    ],
+    "technologies": ["WordPress", "Gutenberg / Custom Blocks", "WooCommerce", "PHP", "MySQL", "Caching & CDN Layers"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Foundation",
+      "headline": "Fixed-Scope Builds With A Care Plan Option",
+      "body": "One transparent quote for the build, plus an optional maintenance plan so updates and security stay someone else's problem.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "Will it be easy for my team to update?", "answer": "That's the point of a custom block setup — your team edits content without fear of breaking the design." },
+      { "question": "Can you migrate our existing WordPress site?", "answer": "Yes, migrations are common — we audit the current build first and flag anything worth rebuilding rather than porting as-is." },
+      { "question": "Do you support WooCommerce stores?", "answer": "Yes, from product catalog setup to payment gateway and shipping configuration." },
+      { "question": "How do you handle plugin bloat?", "answer": "We use the fewest plugins necessary and custom-code the rest, which is where most WordPress performance problems actually come from." }
+    ],
+    "relatedSlugs": ["website-design-development", "search-engine-optimization", "ui-ux-design"]
+  },
+  {
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design Services",
+    "shortDescription": "Interfaces built like set design — every detail earning its place in the frame.",
+    "icon": "layers",
+    "dossierNumber": "008",
+    "heroHeadline": "Design Is The First Conversation You Have With A Stranger",
+    "heroSubcopy": "Before anyone reads your copy, they read your interface. We design digital products through research, wireframing, and visual craft that make first impressions feel inevitable, not accidental.",
+    "benefits": [
+      { "title": "Research Before Aesthetics", "description": "User interviews and behavioral data inform decisions before a single visual choice is made." },
+      { "title": "Systems, Not One-Off Screens", "description": "Design systems and component libraries so your product stays consistent as it grows." },
+      { "title": "Prototyped And Tested", "description": "Interactive prototypes validated with real users before development spends a single hour building." },
+      { "title": "Handoff That Developers Actually Trust", "description": "Detailed specs and assets that eliminate the usual back-and-forth between design and engineering." }
+    ],
+    "features": [
+      "User research and journey mapping",
+      "Information architecture and wireframing",
+      "High-fidelity UI design and design systems",
+      "Interactive prototyping and usability testing",
+      "Design QA through development handoff",
+      "Accessibility review against WCAG standards"
+    ],
+    "workflow": [
+      { "step": "Recon", "description": "Stakeholder interviews, user research, and audit of current product or competitive landscape." },
+      { "step": "Blueprint", "description": "Information architecture and low-fidelity wireframes mapping every core user flow." },
+      { "step": "Design", "description": "High-fidelity UI design built on a documented, reusable design system." },
+      { "step": "Prototype", "description": "Interactive prototypes tested with real users to catch friction before development." },
+      { "step": "Clearance", "description": "Accessibility and usability review against the original research goals." },
+      { "step": "Launch & Watch", "description": "Development handoff and design QA through to launch, so nothing gets lost in translation." }
+    ],
+    "technologies": ["Figma", "Design Systems", "Prototyping Tools", "Usability Testing Platforms", "Accessibility Auditing Tools", "Motion Design"],
+    "pricingCta": {
+      "eyebrow": "Membership Tier: Foundation",
+      "headline": "Scoped By Screens And Flows, Not Vague Hours",
+      "body": "Every design engagement is quoted against a defined set of flows and deliverables you can see before signing.",
+      "ctaLabel": "Request A Private Quote"
+    },
+    "faq": [
+      { "question": "Do you design without building the product?", "answer": "Yes, design-only engagements are common, especially for teams with in-house or existing development resources." },
+      { "question": "What's included in a design system?", "answer": "Documented components, typography, color, spacing rules, and usage guidelines your team can extend independently." },
+      { "question": "Do you conduct user testing?", "answer": "Yes, moderated and unmoderated usability testing is available depending on timeline and budget." },
+      { "question": "How many revision rounds are included?", "answer": "Two structured review rounds per phase, which keeps momentum without endless iteration loops." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "custom-web-application-development"]
+  }
+]

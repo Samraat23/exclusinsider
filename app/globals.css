@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #0b0e1a;
+  --color-midnight-light: #12162a;
+  --color-midnight-lighter: #1a1f38;
+  --color-burgundy: #7a1f2b;
+  --color-burgundy-light: #9a2d3b;
+  --color-burgundy-dark: #4d131c;
+  --color-brass: #c9a45c;
+  --color-brass-light: #ddc08a;
+  --color-brass-dark: #a3803f;
+  --color-cream: #f1ece3;
+  --color-cream-dim: #cfc9bd;
+
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-inter);
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-grain: grain 8s steps(10) infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes grain {
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+    10% {
+      transform: translate(-2%, -3%);
+    }
+    20% {
+      transform: translate(-4%, 2%);
+    }
+    30% {
+      transform: translate(2%, -4%);
+    }
+    40% {
+      transform: translate(-2%, 5%);
+    }
+    50% {
+      transform: translate(-4%, 1%);
+    }
+    60% {
+      transform: translate(3%, 0%);
+    }
+    70% {
+      transform: translate(0%, 3%);
+    }
+    80% {
+      transform: translate(-3%, 0%);
+    }
+    90% {
+      transform: translate(2%, 2%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-midnight);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background-color: var(--color-brass);
+  color: var(--color-midnight);
+}
+
+/* Thin gold scrollbar to match the vault aesthetic */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-midnight);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brass-dark);
+  border-radius: 999px;
+  border: 2px solid var(--color-midnight);
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--color-brass);
+  font-size: 0.72rem;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: -10%;
+  z-index: 60;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: var(--animate-grain);
+}
+
+.vignette-spotlight {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 20%,
+    rgba(201, 164, 92, 0.14) 0%,
+    rgba(11, 14, 26, 0) 55%
+  ),
+  radial-gradient(ellipse 100% 100% at 50% 100%, rgba(122, 31, 43, 0.18) 0%, rgba(11, 14, 26, 0) 60%);
+}
+
+.hairline-frame {
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  position: relative;
+}
+
+.hairline-frame::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(201, 164, 92, 0.15);
+  pointer-events: none;
+}
+
+.focus-gold:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+}

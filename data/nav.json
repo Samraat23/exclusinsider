@@ -1,0 +1,11 @@
+{
+  "primary": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services", "megaMenu": true },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Team", "href": "/team" },
+    { "label": "Contact Us", "href": "/contact" }
+  ],
+  "cta": { "label": "Request Access", "href": "/contact" }
+}

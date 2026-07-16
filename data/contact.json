@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Application For Access",
+  "heading": "Tell Us About Your Brand",
+  "subcopy": "There's no application fee and no obligation. We read every submission personally and respond within three business days — with an honest answer either way.",
+  "formFields": {
+    "name": "Full Name",
+    "email": "Work Email",
+    "company": "Company",
+    "budget": "Estimated Monthly Budget",
+    "budgetOptions": ["Under $5,000", "$5,000 – $15,000", "$15,000 – $40,000", "$40,000+"],
+    "service": "Primary Interest",
+    "message": "Tell Us About Your Goals"
+  },
+  "directLine": {
+    "heading": "Prefer A Direct Line?",
+    "body": "Serious inquiries only. We keep this line quiet on purpose."
+  },
+  "offices": [
+    { "city": "New York (HQ)", "address": "1 Vault Street, Floor 41, New York, NY 10005" },
+    { "city": "Los Angeles", "address": "By appointment — Arts District" },
+    { "city": "London", "address": "By appointment — Fitzrovia" }
+  ]
+}

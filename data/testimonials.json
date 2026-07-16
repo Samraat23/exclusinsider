@@ -1,0 +1,51 @@
+[
+  {
+    "id": "t1",
+    "quote": "They don't behave like an agency you hired. They behave like a partner who has more to lose than you do if it doesn't work.",
+    "name": "R. Callahan",
+    "title": "CEO, Direct-to-Consumer Apparel Brand",
+    "result": "Revenue +182% in 14 months"
+  },
+  {
+    "id": "t2",
+    "quote": "We'd been burned by two agencies before ExclusInsider. The difference was obvious in the first strategy call — they asked harder questions than we'd asked ourselves.",
+    "name": "M. Delacroix",
+    "title": "VP Marketing, Hospitality Group",
+    "result": "Organic traffic +240% YoY"
+  },
+  {
+    "id": "t3",
+    "quote": "The reporting alone is worth the retainer. No spin, no filtered wins — just the actual numbers and what they did about them.",
+    "name": "S. Whitfield",
+    "title": "Founder, B2B SaaS Platform",
+    "result": "CAC reduced by 37%"
+  },
+  {
+    "id": "t4",
+    "quote": "They rebuilt our site in ten weeks and it outperformed the previous three-year-old build within the first month.",
+    "name": "A. Nakamura",
+    "title": "Director of Digital, Financial Services Firm",
+    "result": "Conversion rate +64%"
+  },
+  {
+    "id": "t5",
+    "quote": "Every account we've had elsewhere handed us off to a junior team within a quarter. Two years in, we still work directly with the same senior lead.",
+    "name": "T. Osei",
+    "title": "COO, Wellness & Beauty Brand",
+    "result": "Client since 2023"
+  },
+  {
+    "id": "t6",
+    "quote": "It's rare to find a team that says no to work that isn't a fit. That restraint is exactly why I trust the work they say yes to.",
+    "name": "L. Fitzgerald",
+    "title": "CMO, Private Real Estate Fund",
+    "result": "Qualified leads +156%"
+  },
+  {
+    "id": "t7",
+    "quote": "The app they built handles four times the load we launched with and hasn't needed a rebuild once. That's rarer than it should be.",
+    "name": "K. Bergstrom",
+    "title": "Head of Product, Logistics Startup",
+    "result": "99.98% uptime since launch"
+  }
+]

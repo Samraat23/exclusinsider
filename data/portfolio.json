@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "velour-house-relaunch",
+    "name": "Velour House",
+    "category": "Website Design & Development",
+    "summary": "A full site rebuild and SEO foundation for a luxury home goods brand, taking organic revenue from a stagnant baseline to their strongest quarter on record.",
+    "result": "Organic revenue +196% in two quarters"
+  },
+  {
+    "slug": "meridian-co-app",
+    "name": "Meridian & Co.",
+    "category": "Mobile App Development",
+    "summary": "A member booking application built to replace three disconnected tools, now handling every reservation across their studio network.",
+    "result": "Booking completion rate +58%"
+  },
+  {
+    "slug": "northgate-capital-search",
+    "name": "Northgate Capital",
+    "category": "Search Engine Optimization",
+    "summary": "A twelve-month technical and editorial SEO program for a financial services firm operating in a heavily regulated, high-competition category.",
+    "result": "Page-one keywords from 12 to 210"
+  },
+  {
+    "slug": "arkon-labs-lifecycle",
+    "name": "Arkon Labs",
+    "category": "Email Marketing Services",
+    "summary": "A full lifecycle email rebuild for a SaaS platform, replacing a single generic newsletter with eleven behavioral automation flows.",
+    "result": "Email-attributed revenue +312%"
+  },
+  {
+    "slug": "the-standing-room-social",
+    "name": "The Standing Room",
+    "category": "Social Media Marketing",
+    "summary": "A ground-up social presence for a hospitality group, built on a content strategy engineered around actual reservation behavior, not follower vanity.",
+    "result": "Reservation-attributed traffic +224%"
+  },
+  {
+    "slug": "gilt-foundry-platform",
+    "name": "Gilt Foundry",
+    "category": "Custom Web Application Development",
+    "summary": "An internal operations platform replacing five disconnected spreadsheets and a legacy tool, now running the client's entire production pipeline.",
+    "result": "Operational hours saved: 26/week"
+  }
+]
